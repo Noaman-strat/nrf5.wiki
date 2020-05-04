@@ -8,3 +8,5 @@ Welcome to the nrf5 wiki!
 [[Configure NRF_SDH_CLOCK_LF_SRC]] - Since raytac modules do not have a 32Khz crystal, RC must be selected as clock source
 
 [[Programming Softdevice]]
+
+[[Updating Advertisement data]]
