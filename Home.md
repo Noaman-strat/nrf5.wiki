@@ -9,4 +9,6 @@ Welcome to the nrf5 wiki!
 
 [[Programming Softdevice]]
 
+[[Power Consumption Fix]]
+
 [[Updating Advertisement data]]
